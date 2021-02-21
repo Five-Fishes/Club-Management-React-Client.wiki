@@ -1,4 +1,3 @@
-### [Version 0.1 Initial Design](https://www.figma.com/file/6QFY11R1eLyLdDQst0OyQD/Third-CC-Web-App)
 ### [Version 0.2 Updated Design - Feb 2021](https://www.figma.com/file/Le9FADTclndB29aP8Yju42/Third-CC-Web-App-(Copy))
 Module Included
 * Core Components
@@ -25,3 +24,5 @@ Module Included
   * CC Debt Tab
   * Create Transaction Page
 * Member Module
+
+### [Version 0.1 Initial Design](https://www.figma.com/file/6QFY11R1eLyLdDQst0OyQD/Third-CC-Web-App)
