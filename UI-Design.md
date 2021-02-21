@@ -12,7 +12,16 @@ Module Included
   * Forgot Password
   * Complete Profile
   * User Profile View
-* Event Module
-  * Event Details Tab
-  * Event Timeline Tab
-  * Event Timeline Tab
+* Event Module (Management Team + Member View)
+  * Event Details Tab with CRUD
+  * Event Timeline Tab with CRUD
+  * Event Checklist Tab with CRUD
+  * Event Budget Tab with CRUD
+  * Event Attendee Tab with Read
+  * Event Crew Tab with CRUD
+* Finance Module
+  * All Transactions Tab
+  * Members Debt Tab
+  * CC Debt Tab
+  * Create Transaction Page
+* Member Module
